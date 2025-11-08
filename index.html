@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinhar o número</title>
+    <!-- PWA Tags -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#00796b">
+    <link rel="apple-touch-icon" href="https://images.icon-icons.com/41/PNG/128/aceofspades_poker_card_7242.png">
+
+    <link rel="icon" type="image/png" href="https://images.icon-icons.com/41/PNG/128/aceofspades_poker_card_7242.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="instructions-container">
+        <h2>Vou adivinhar seu número</h2>
+        <p>
+            Para eu adivinhar o número que você escolheu, preciso que selecione os cards onde seu número aparece
+        </p>
+    </div>
+    <div class="card-container">
+        <div class="card card-ten">
+            <div class="card-header">
+                <h2>Ten</h2>
+                <input type="checkbox" class="card-checkbox card-checkbox-ten">
+            </div>
+            <table>
+                <tr><td>1</td><td>3</td><td>5</td><td>7</td></tr>
+                <tr><td>9</td><td>11</td><td>13</td><td>15</td></tr>
+                <tr><td>17</td><td>19</td><td>21</td><td>23</td></tr>
+                <tr><td>25</td><td>27</td><td>29</td><td>31</td></tr>
+                <tr><td>33</td><td>35</td><td>37</td><td>39</td></tr>
+                <tr><td>41</td><td>43</td><td>45</td><td>47</td></tr>
+                <tr><td>49</td><td>51</td><td>53</td><td>55</td></tr>
+                <tr><td>57</td><td>59</td><td>61</td><td>63</td></tr>
+            </table>
+        </div>
+        <div class="card card-jack">
+            <div class="card-header">
+                <h2>Jack</h2>
+                <input type="checkbox" class="card-checkbox card-checkbox-jack">
+            </div>
+            <table>
+                <tr><td>2</td><td>3</td><td>6</td><td>7</td></tr>
+                <tr><td>10</td><td>11</td><td>14</td><td>15</td></tr>
+                <tr><td>18</td><td>19</td><td>22</td><td>23</td></tr>
+                <tr><td>26</td><td>27</td><td>30</td><td>31</td></tr>
+                <tr><td>34</td><td>35</td><td>38</td><td>39</td></tr>
+                <tr><td>42</td><td>43</td><td>46</td><td>47</td></tr>
+                <tr><td>50</td><td>51</td><td>54</td><td>55</td></tr>
+                <tr><td>58</td><td>59</td><td>62</td><td>63</td></tr>
+            </table>
+        </div>
+        <div class="card card-queen">
+            <div class="card-header">
+                <h2>Queen</h2>
+                <input type="checkbox" class="card-checkbox card-checkbox-queen">
+            </div>
+            <table>
+                <tr><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+                <tr><td>12</td><td>13</td><td>14</td><td>15</td></tr>
+                <tr><td>20</td><td>21</td><td>22</td><td>23</td></tr>
+                <tr><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+                <tr><td>36</td><td>37</td><td>38</td><td>39</td></tr>
+                <tr><td>44</td><td>45</td><td>46</td><td>47</td></tr>
+                <tr><td>52</td><td>53</td><td>54</td><td>55</td></tr>
+                <tr><td>60</td><td>61</td><td>62</td><td>63</td></tr>
+            </table>
+        </div>
+        <div class="card card-king">
+            <div class="card-header">
+                <h2>King</h2>
+                <input type="checkbox" class="card-checkbox card-checkbox-king">
+            </div>
+            <table>
+                <tr><td>8</td><td>9</td><td>10</td><td>11</td></tr>
+                <tr><td>12</td><td>13</td><td>14</td><td>15</td></tr>
+                <tr><td>24</td><td>25</td><td>26</td><td>27</td></tr>
+                <tr><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+                <tr><td>40</td><td>41</td><td>42</td><td>43</td></tr>
+                <tr><td>44</td><td>45</td><td>46</td><td>47</td></tr>
+                <tr><td>56</td><td>57</td><td>58</td><td>59</td></tr>
+                <tr><td>60</td><td>61</td><td>62</td><td>63</td></tr>
+            </table>
+        </div>
+        <div class="card card-ace">
+            <div class="card-header">
+                <h2>Ace</h2>
+                <input type="checkbox" class="card-checkbox card-checkbox-ace">
+            </div>
+            <table>
+                <tr><td>16</td><td>17</td><td>18</td><td>19</td></tr>
+                <tr><td>20</td><td>21</td><td>22</td><td>23</td></tr>
+                <tr><td>24</td><td>25</td><td>26</td><td>27</td></tr>
+                <tr><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+                <tr><td>48</td><td>49</td><td>50</td><td>51</td></tr>
+                <tr><td>52</td><td>53</td><td>54</td><td>55</td></tr>
+                <tr><td>56</td><td>57</td><td>58</td><td>59</td></tr>
+                <tr><td>60</td><td>61</td><td>62</td><td>63</td></tr>
+            </table>
+        </div>
+        <div class="card card-royal-flush">
+            <div class="card-header">
+                <h2>Royal Flush</h2>
+                <input type="checkbox" class="card-checkbox card-checkbox-royal-flush">
+            </div>
+            <table>
+                <tr><td>32</td><td>33</td><td>34</td><td>35</td></tr>
+                <tr><td>36</td><td>37</td><td>38</td><td>39</td></tr>
+                <tr><td>40</td><td>41</td><td>42</td><td>43</td></tr>
+                <tr><td>44</td><td>45</td><td>46</td><td>47</td></tr>
+                <tr><td>48</td><td>49</td><td>50</td><td>51</td></tr>
+                <tr><td>52</td><td>53</td><td>54</td><td>55</td></tr>
+                <tr><td>56</td><td>57</td><td>58</td><td>59</td></tr>
+                <tr><td>60</td><td>61</td><td>62</td><td>63</td></tr>
+            </table>
+        </div>
+    </div>
+    <div class="game-controls-container">
+        <button id="checkResultBtn">Verificar Resultado</button>
+        <button id="playAgainBtn">Jogar Novamente</button>
+        <div id="resultDisplay"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Registra o Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => console.log('Service Worker registrado com sucesso:', registration))
+                    .catch(error => console.log('Falha ao registrar o Service Worker:', error));
+            });
+        }
+    </script>
+</body>
+</html>
