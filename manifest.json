@@ -1,0 +1,25 @@
+{
+    "name": "Magic O",
+    "short_name": "Magic O",
+    "description": "Um jogo de adivinhação de números.",
+    "start_url": ".",
+    "scope": ".",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#f4f4f4",
+    "theme_color": "#00796b",
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}

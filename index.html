@@ -121,15 +121,34 @@
     <div class="game-controls-container">
         <button id="checkResultBtn">Verificar Resultado</button>
         <button id="playAgainBtn">Jogar Novamente</button>
+        <button id="installBtn" style="display: none;">Instalar App</button>
         <div id="resultDisplay"></div>
     </div>
 
     <script src="script.js"></script>
     <script>
-        // Registra o Service Worker
+        let deferredPrompt;
+        const installBtn = document.getElementById('installBtn');
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            // Previne que o mini-infobar apareça no Chrome
+            e.preventDefault();
+            // Guarda o evento para que possa ser acionado mais tarde.
+            deferredPrompt = e;
+            // Mostra o botão de instalação
+            installBtn.style.display = 'block';
+        });
+
+        installBtn.addEventListener('click', (e) => {
+            // Esconde o botão, pois o prompt será mostrado
+            installBtn.style.display = 'none';
+            // Mostra o prompt de instalação
+            deferredPrompt.prompt();
+        });
+
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/sw.js')
+                navigator.serviceWorker.register('sw.js')
                     .then(registration => console.log('Service Worker registrado com sucesso:', registration))
                     .catch(error => console.log('Falha ao registrar o Service Worker:', error));
             });
